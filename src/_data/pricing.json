@@ -5,7 +5,7 @@
       "name": "New Patient Visit",
       "amount": 140,
       "unit": "per visit",
-      "description": "Your first comprehensive visit \u2014 history, assessment, and a care plan built around you."
+      "description": "Your first comprehensive visit — history, assessment, and a care plan built around you."
     },
     {
       "name": "Follow-Up Visit",
@@ -53,7 +53,7 @@
       "name": "STI Screening and Testing ",
       "amount": 75,
       "unit": "Per Visit ",
-      "description": "Confidential, routine STI screening or discuss concerns about possible exposure. Order labs when clinical indicated and review results with you. "
+      "description": "Confidential, routine STI screening or discuss concerns about possible exposure. Order labs when clinically indicated and review results with you. "
     }
   ],
   "cancellation": {
