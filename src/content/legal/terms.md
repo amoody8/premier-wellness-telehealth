@@ -88,7 +88,7 @@ You agree to indemnify and hold harmless Premier Wellness Telehealth, LLC and it
 
 ## Governing Law
 
-These Terms are governed by the laws of the State of Florida, without regard to its conflict-of-laws principles. Any dispute arising under these Terms shall be brought in the state or federal courts located in **[ county ]** County, Florida, and you consent to the jurisdiction of those courts.
+These Terms are governed by the laws of the State of Florida, without regard to its conflict-of-laws principles. 
 
 ## Changes to These Terms
 
