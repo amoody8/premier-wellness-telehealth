@@ -5,9 +5,10 @@ heading: Terms of *Service*
 description: Terms governing your use of the Premier Wellness Telehealth website and services.
 order: 3
 draft: false
-effectiveDate: ''
-lastUpdated: ''
+effectiveDate: '2026-11-25'
+lastUpdated: '2026-11-25'
 ---
+
 
 
 
