@@ -5,10 +5,11 @@ heading: Notice of *Privacy Practices*
 description: How Premier Wellness Telehealth uses and protects your health information under HIPAA.
 order: 1
 draft: false
-effectiveDate: ''
-lastUpdated: ''
+effectiveDate: '2026-11-25'
+lastUpdated: '2026-11-25'
 tocSkipFirst: true
 ---
+
 
 
 
