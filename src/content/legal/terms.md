@@ -13,6 +13,7 @@ lastUpdated: '2026-11-25'
 
 
 
+
 ## Acceptance of Terms
 
 These Terms of Service (“**Terms**”) govern your use of **premierwellnesstelehealth.com** (the “**Website**”), operated by Premier Wellness Telehealth, LLC (“**Premier Wellness**,” “**we**,” or “**us**”). By accessing or using the Website, you agree to be bound by these Terms. If you do not agree, please do not use the Website.
@@ -53,7 +54,7 @@ Payment is collected at the time of service through our EMR provider’s secure 
 
 ## Cancellations and No-Shows
 
-We ask that you cancel or reschedule appointments at least **[ 24 ]** hours in advance whenever possible. Missed appointments and late cancellations may be subject to a fee of **$[ amount ]**. Specific terms will be disclosed during scheduling.
+We ask that you cancel or reschedule appointments at least  24 hours in advance. Missed appointments and late cancellations may be subject to a fee of $50.00 fee. 
 
 ## Acceptable Use
 
