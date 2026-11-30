@@ -50,7 +50,7 @@ We reserve the right to decline service in situations where telehealth is not cl
 
 Appointments are scheduled through our EMR provider. Pricing for services is published on the Website and may change from time to time. Premier Wellness operates on a cash-pay model; we do not currently bill insurance.
 
-Payment is collected at the time of service through our EMR provider’s secure payment processor. Memberships, if elected, are billed monthly and may be cancelled at any time with future renewals stopping at the end of the current billing period.
+Payment is collected at the time of service through our EMR provider’s secure payment processor. 
 
 ## Cancellations and No-Shows
 
