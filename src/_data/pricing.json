@@ -11,7 +11,7 @@
       "name": "Follow-Up Visit",
       "amount": 90,
       "unit": "per visit",
-      "description": "Ongoing care, chronic condition follow-up, and treatment adjustments."
+      "description": "Chronic condition follow-up, and treatment adjustments."
     },
     {
       "name": "Lab Review Visit",
