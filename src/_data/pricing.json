@@ -27,7 +27,7 @@
     },
     {
       "name": "Acute Visit ",
-      "amount": 130,
+      "amount": 120,
       "unit": "per visit ",
       "description": "Same day sick visit "
     },
