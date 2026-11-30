@@ -1,12 +1,9 @@
 ---
-title: Primary & Preventive Care
+title: General & Preventive Care
 order: 2
 icon: shield
-summary: Preventive wellness assessments, lab review, medication refills, and ongoing primary care support.
-intro: >-
-  Preventive care focused on your health history, risk factors, recommended
-  screenings, and a plan you understand. Some preventive needs may require
-  in-person services.
+summary: 'Preventive wellness assessments, lab review, medication refills, and ongoing primary care support.'
+intro: 'Preventive care focused on your health history, risk factors, recommended screenings, and a plan you understand. Some preventive needs may require in-person services.'
 groups:
   - title: Preventive Wellness Visits
     icon: shield-check
@@ -38,8 +35,6 @@ groups:
       - Testing options and counseling
       - Symptom evaluation and laboratory follow-up
       - Treatment when clinically appropriate
-clinicalNote: >-
-  "Preventive Wellness Visit" describes a self-pay preventive assessment with this
-  practice. It is not the same as, and is not billed as, the Medicare Annual
-  Wellness Visit benefit.
+clinicalNote: '"Preventive Wellness Visit" describes a self-pay preventive assessment with this practice. It is not the same as, and is not billed as, the Medicare Annual Wellness Visit benefit.'
 ---
+
