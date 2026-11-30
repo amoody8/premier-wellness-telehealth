@@ -2,7 +2,7 @@
 title: General & Preventive Care
 order: 2
 icon: shield
-summary: 'Preventive wellness assessments, lab review, medication refills, and ongoing primary care support.'
+summary: 'Preventive wellness assessments, lab review, medication refills, and chronic condition support.'
 intro: 'Preventive care focused on your health history, risk factors, recommended screenings, and a plan you understand. Some preventive needs may require in-person services.'
 groups:
   - title: Preventive Wellness Visits
