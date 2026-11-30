@@ -36,6 +36,12 @@
       "amount": 200,
       "unit": "per visit ",
       "description": "Individualized, evidence-based weight management for eligible adults. Prescription for medication may be provided when clinically appropriate.  "
+    },
+    {
+      "name": "Hospital Discharge Follow Up ",
+      "amount": 150,
+      "unit": "Per visit ",
+      "description": "Review discharge instructions, review medication changes, medication refills when clinically appropriate, review lab results and help you understand what comes next. "
     }
   ],
   "cancellation": {
