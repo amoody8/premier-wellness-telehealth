@@ -575,11 +575,26 @@ export default defineConfig({
         },
         {
           type: "string",
+          name: "notesTitle",
+          label: "What To Know \u2014 Heading",
+        },
+        {
+          type: "string",
           name: "notes",
-          label: "Payment Notes",
+          label: "What To Know \u2014 Bullet Points",
           list: true,
-          ui: { component: "textarea" },
-          description: "Bullet points shown under the prices.",
+          // No ui.component here: on a list field it applies to the list
+          // rather than each item, which collapsed the editor to a single
+          // input instead of one row per bullet.
+          ui: {
+            itemProps: (item) => ({
+              label: typeof item === "string" && item.length > 60
+                ? item.slice(0, 60) + "\u2026"
+                : item || "New bullet",
+            }),
+          },
+          description:
+            "The bullet points under the prices. Use the + button to add one, the handle to drag it into order, and the menu to delete.",
         },
       ],
     },

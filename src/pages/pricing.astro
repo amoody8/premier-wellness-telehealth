@@ -4,8 +4,8 @@ import client from "../../tina/__generated__/client";
 import Base from "../layouts/Base.astro";
 import WaveDivider from "../components/partials/WaveDivider.astro";
 import CtaStrip from "../components/sections/CtaStrip.astro";
-import { derived } from "../lib/derived.js";
-import { inlineMarkdown } from "../lib/markdown.js";
+import { contentTokens } from "../lib/derived.js";
+import { inlineMarkdown, resolveTokens } from "../lib/markdown.js";
 
 const result = await requestWithMetadata(
   client.queries.pricing({ relativePath: "pricing.json" }),
@@ -55,10 +55,15 @@ const pricing = result.data.pricing;
         </div>
 
         <div class="pricing-notes">
-          <h4>What to know</h4>
+          <h4 data-tina-field={tinaField(pricing, "notesTitle")}>{pricing.notesTitle}</h4>
           <ul>
-            {pricing.notes?.map((note: any) => <li>{note}</li>)}
-            <li>{derived.cancellationPolicy}</li>
+            {
+              pricing.notes?.map((note: any, i: number) => (
+                <li data-tina-field={tinaField(pricing, `notes.${i}` as any)}>
+                  {resolveTokens(note, contentTokens)}
+                </li>
+              ))
+            }
           </ul>
         </div>
       </div>

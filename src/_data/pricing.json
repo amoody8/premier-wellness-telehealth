@@ -5,7 +5,7 @@
       "name": "New Patient Visit",
       "amount": 140,
       "unit": "per visit",
-      "description": "Your first comprehensive visit — history, assessment, and a care plan built around you."
+      "description": "Your first comprehensive visit \u2014 history, assessment, and a care plan built around you."
     },
     {
       "name": "Follow-Up Visit",
@@ -72,7 +72,13 @@
       "body": "We accept Visa, Mastercard, Discover, American Express and Visa Debit card. "
     }
   ],
+  "notesTitle": "What to know",
   "notes": [
-    "Premier Wellness Telehealth is a self-pay practice and does not bill or accept health insurance.\n\nYou have the right to request a Good Faith Estimate. Email: support@premierwellnesstelehealth.com\n\nLaboratory testing, imaging, medications, and services provided by outside facilities are not included in the visit fee.\n\nPatients may request documentation of their visit for personal records; reimbursement by an insurance plan is not guaranteed.\n\nControlled substances are not prescribed."
+    "Premier Wellness Telehealth is a self-pay practice and does not bill or accept health insurance.",
+    "You have the right to request a Good Faith Estimate. Email: support@premierwellnesstelehealth.com",
+    "Laboratory testing, imaging, medications, and services provided by outside facilities are not included in the visit fee.",
+    "Patients may request documentation of their visit for personal records; reimbursement by an insurance plan is not guaranteed.",
+    "Controlled substances are not prescribed.",
+    "{{ cancellationPolicy }}"
   ]
 }
