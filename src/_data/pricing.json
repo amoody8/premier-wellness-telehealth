@@ -48,6 +48,12 @@
       "amount": 120,
       "unit": "Per Visit ",
       "description": "Common health concerns, including contraceptive management, urinary symptoms, vaginal symptoms, STI testing, and preventative health questions. "
+    },
+    {
+      "name": "STI Screening and Testing ",
+      "amount": 75,
+      "unit": "Per Visit ",
+      "description": "Confidential, routine STI screening or discuss concerns about possible exposure. Order labs when clinical indicated and review results with you. "
     }
   ],
   "cancellation": {
