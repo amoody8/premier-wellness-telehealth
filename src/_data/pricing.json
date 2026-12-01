@@ -11,7 +11,7 @@
       "name": "Chronic Condition Follow-Up Visit",
       "amount": 90,
       "unit": "per visit",
-      "description": "Chronic condition follow-up, and treatment adjustments."
+      "description": "Chronic condition follow-up, with treatment adjustments when clinically indicated. "
     },
     {
       "name": "Lab Review Visit",
@@ -29,25 +29,25 @@
       "name": "Acute Visit ",
       "amount": 120,
       "unit": "per visit ",
-      "description": "Same day sick visit - (when available), for common illnesses. "
+      "description": "Same-day visits for non emergent common illnesses. "
     },
     {
       "name": "Medical Weight Management - Consult",
       "amount": 200,
       "unit": "per visit ",
-      "description": "Individualized, evidence-based weight management for eligible adults. Prescription for medication may be provided when clinically appropriate.  "
+      "description": "Individualized, evidence-based weight management for eligible adults. Medication may be prescribed when clinically appropriate.  "
     },
     {
-      "name": "Hospital Discharge Follow Up ",
+      "name": "Hospital Discharge Follow-Up ",
       "amount": 150,
       "unit": "Per visit ",
-      "description": "Review discharge instructions, review medication changes, review lab results and help you understand what comes next. "
+      "description": "Review discharge instructions, medications, lab results and help you understand what comes next. "
     },
     {
       "name": "Women's Health",
       "amount": 120,
       "unit": "Per Visit ",
-      "description": "Common health concerns, including contraceptive management, urinary symptoms, vaginal symptoms, STI testing, and preventative health questions. "
+      "description": "Common health concerns, including contraceptive management, urinary symptoms, vaginal symptoms, STI testing. "
     },
     {
       "name": "STI Screening and Testing ",
@@ -68,8 +68,8 @@
       "body": "Payment is due at the time of your visit. We do not bill or accept health insurance, which keeps pricing straightforward and avoids insurance authorization requirements."
     },
     {
-      "title": "Payment Method ",
-      "body": "We accept Visa, Mastercard, Discover, American Express and Visa Debit card. "
+      "title": "Payment Methods",
+      "body": "We accept Visa, Mastercard, Discover, American Express and Visa debit cards"
     }
   ],
   "notesTitle": "What to know",
