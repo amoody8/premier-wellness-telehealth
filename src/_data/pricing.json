@@ -29,7 +29,7 @@
       "name": "Acute Visit ",
       "amount": 120,
       "unit": "per visit ",
-      "description": "Same day sick visit - (when available), for common illnesses. This service is not indicated for medical emergencies. "
+      "description": "Same day sick visit - (when available), for common illnesses. "
     },
     {
       "name": "Medical Weight Management - Consult",
