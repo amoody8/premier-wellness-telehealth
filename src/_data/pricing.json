@@ -23,7 +23,7 @@
       "name": "Medication Refill Visit",
       "amount": 55,
       "unit": "per visit",
-      "description": "Medication review and refills when safe and clinically appropriate."
+      "description": "Medication review and refills when clinically appropriate."
     },
     {
       "name": "Acute Visit ",
