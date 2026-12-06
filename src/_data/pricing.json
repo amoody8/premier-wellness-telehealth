@@ -32,7 +32,7 @@
       "description": "Same-day visits for non emergent common illnesses. "
     },
     {
-      "name": "Medical Weight Management - Consult",
+      "name": "Medical Weight Management - Initial Visit",
       "amount": 200,
       "unit": "per visit ",
       "description": "Individualized, evidence-based weight management for eligible adults. Medication may be prescribed when clinically appropriate.  "
