@@ -54,6 +54,12 @@
       "amount": 75,
       "unit": "Per Visit ",
       "description": "Confidential, routine STI screening or concerns about possible exposure.  "
+    },
+    {
+      "name": "Weight Management Follow-up ",
+      "amount": 90,
+      "unit": "Per Visit",
+      "description": "Review progress and treatment plan. Medication and lab costs separately. "
     }
   ],
   "cancellation": {
