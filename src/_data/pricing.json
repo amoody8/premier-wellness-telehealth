@@ -9,7 +9,7 @@
     },
     {
       "name": "Chronic Condition Follow-Up Visit",
-      "amount": 90,
+      "amount": 80,
       "unit": "per visit",
       "description": "Chronic condition follow-up, with treatment adjustments when clinically indicated. "
     },
